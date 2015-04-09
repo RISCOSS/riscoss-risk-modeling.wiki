@@ -1,6 +1,6 @@
 [RISCOSS Models](Home)
 
-**Tutorials/Guides*
+**Tutorials/Guides**
 * [How to create a Risk Model](How to create a Risk Model) 
 * [How to create a Goal Model](How to create a Goal Model)
 
