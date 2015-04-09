@@ -12,5 +12,18 @@ The RiskML meta-model defines the modelling primitives of risk and the interplay
 ![](https://github.com/RISCOSS/riscoss-risk-modeling/wiki/images/RiskMLmetamodel.png)
 
 ##RiskML Primitives
+|Construct | Definition |
+|----------|------------|
+|Indicator|An indicator is representation of one (raw value) or more (composite value) measures of some entity|
+|Situation|A situation is a partial state-of-affairs where some facts are true, others false, and some neither true nor false|
+|Event|An event is the occurrence, at a given place and time, of a change in circumstances for the concept of risk event in requirements engineering).|
+
+|Attribute|Definition|
+|---------|-----------|
+|Satisfaction|A situation is satisfied if there is evidence that the state of affairs it describes holds|
+|Likelihood|An event is likely if it’s occurrence is possible|
+|Significance|An event is significant if its occurrence is perceived as negative with respect to some goals or assets|
+|Exposure|Probability and Criticality values are relevant to the extent that they tell us under- stand which events are potentially dangerous, that is, are risky. We call this Riskiness value|
+|Satisfiability|A goal is satisfiable if there is some evidence that it may be fulfilled in the future; if there is evidence that something may prevent the goal’s fulfilment, the goal is said to be threatened|
 
 #Risk Model persistency
