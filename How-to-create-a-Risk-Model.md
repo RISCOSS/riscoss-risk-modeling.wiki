@@ -2,7 +2,7 @@ Risk models are represented using a formal modelling language (RiskML) that allo
 
 #RiskML Language
 
-The RISCOSS risk modelling language contains the main concepts of **Indicator**, **Situation**, **Event ** and Goal. These concepts are characterised by properties, and are linked with each other through relationships. Risks, their assessment and mitigation possibilities, emerge from the interplay of concepts, relations and properties, and are the result of the different analysis types.
+The RISCOSS risk modelling language contains the main concepts of **Indicator**, **Situation**, **Event** and **Goal**. These concepts are characterised by properties, and are linked with each other through relationships. Risks, their assessment and mitigation possibilities, emerge from the interplay of concepts, relations and properties, and are the result of the different analysis types.
 
 ![](images/RiskMLexample.png)
 
@@ -42,3 +42,53 @@ The different constructs are connected by the following relationships. Construct
 (1)**Transformation Functions**. An indicator depends on the underlying measure(s) through e certain function. A transformation function maps absolute numbers of measures onto indicator intervals [0..1]. Function can be of different nature. Pure mathematical functions, such as 1-(1/(x+1)), depend only on the measurement; more sophisticated functions depend on other statistical parameters, such as the standard deviation of the measures. Transformation function can be customized using embedded JavaScript code. The precise transformation function is embedded into the mode files, and is called by the risk analysis engine when a risk analysis is executed on that model.
 
 #Risk Model persistency
+RiskML models are stored into xml files. The DTD of the RikML xml files is reported below.
+```xml
+<!ELEMENT riscoss (model+)>
+<!ELEMENT diagram (entities, relationships)>
+<!ELEMENT entities ((indicator | situation | event | goal)*)>
+<!ELEMENT relationships ((indicate | expose | protect | increase | reduce | impact)*)>
+<!ATTLIST indicate target IDREF #REQUIRED>
+<!ATTLIST indicate source IDREF #REQUIRED>
+<!ATTLIST indicate weight CDATA #IMPLIED>
+<!ATTLIST indicate function CDATA "">
+<!ATTLIST expose target IDREF #REQUIRED>
+<!ATTLIST expose source IDREF #REQUIRED>
+<!ATTLIST expose weight CDATA #IMPLIED>
+<!ATTLIST expose function CDATA "">
+<!ATTLIST protect target IDREF #REQUIRED>
+<!ATTLIST protect source IDREF #REQUIRED>
+<!ATTLIST protect weight CDATA #IMPLIED>
+<!ATTLIST protect function CDATA "">
+<!ATTLIST increase target IDREF #REQUIRED>
+<!ATTLIST increase source IDREF #REQUIRED>
+<!ATTLIST increase weight CDATA #IMPLIED>
+<!ATTLIST increase function CDATA "">
+<!ATTLIST reduce target IDREF #REQUIRED>
+<!ATTLIST reduce source IDREF #REQUIRED>
+<!ATTLIST reduce weight CDATA #IMPLIED>
+<!ATTLIST reduce function CDATA "">
+<!ATTLIST impact target IDREF #REQUIRED>
+<!ATTLIST impact source IDREF #REQUIRED>
+<!ATTLIST impact weight CDATA #IMPLIED>
+<!ATTLIST impact function CDATA "">
+<!ELEMENT indicator (property*)>
+<!ELEMENT situation (property*)>
+<!ELEMENT event (property*)>
+<!ELEMENT goal (property*)>
+<!ATTLIST indicator id ID #REQUIRED>
+<!ATTLIST indicator input CDATA "false">
+<!ATTLIST indicator label CDATA "">
+<!ATTLIST indicator question CDATA "">
+<!ATTLIST indicator datatype #IMPLIED "real">
+<!ATTLIST indicate min CDATA #IMPLIED>
+<!ATTLIST indicate max CDATA #IMPLIED>
+<!ATTLIST situation id ID #REQUIRED>
+<!ATTLIST event label CDATA "">
+<!ATTLIST event id ID #REQUIRED>
+<!ATTLIST event label CDATA "">
+<!ATTLIST event output CDATA "true">
+<|ATTLIST property name (input | label | question | datatype | output | min | max)>
+<|ATTLIST property value #REQUIRED>
+```
+File [riskml-schema.txt](https://github.com/RISCOSS/riscoss-risk-modeling/riskml-schema.txt) contains the XML schema for the RiskML language. 
