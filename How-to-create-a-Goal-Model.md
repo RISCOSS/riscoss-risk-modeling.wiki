@@ -27,15 +27,15 @@ The following table describes the tags used by iStarML to represent the differen
 
 |Tag|Goal model element|
 |---|------------------|
-|<diagram>|Contains the entire model (root element)|
-|<actor>|Contains all the elements related to this actor (i.e., defines its boundary). It must be inside a <diagram> element|
-|<actorLink>|Contains the information about a link. It must be inside an <actor> element|
-|<boundary>|Contains all the internal intentional elements inside an actor. It must be inside an <actor> element|
-|<ielement>|Contains the information about an intentional element (IE). This element can be found inside a <boundary> element (internal IE) or inside the <diagram> element (dependum)|
-|<ielementLink>|Contains the information regarding an IE decomposition (means-end, decomposition or contribution). It must be inside an <ielement> element included in a <boundary> element|
-|<dependency>|Contains the information regarding a dependency. It must be inside a <ielement> element not included in the <diagram> elmement (dependum)|
-|<depender>|Contains the information regarding the depender in a dependency. It must be inside a <dependency> element|
-|<dependee>|Contains the information regarding the dependee in a dependency. It must be inside a <dependency> element|
+|\<diagram\>|Contains the entire model (root element)|
+|\<actor\>|Contains all the elements related to this actor (i.e., defines its boundary). It must be inside a \<diagram\> element|
+|\<actorLink\>|Contains the information about a link. It must be inside an \<actor\> element|
+|\<boundary\>|Contains all the internal intentional elements inside an actor. It must be inside an \<actor\> element|
+|\<ielement\>|Contains the information about an intentional element (IE). This element can be found inside a \<boundary\> element (internal IE) or inside the \<diagram\> element (dependum)|
+|\<ielementLink\>|Contains the information regarding an IE decomposition (means-end, decomposition or contribution). It must be inside an \<ielement\> element included in a \<boundary\> element|
+|\<dependency\>|Contains the information regarding a dependency. It must be inside a \<ielement\> element not included in the \<diagram\> elmement (dependum)|
+|\<depender\>|Contains the information regarding the depender in a dependency. It must be inside a \<dependency\> element|
+|\<dependee\>|Contains the information regarding the dependee in a dependency. It must be inside a \<dependency\> element|
 
 The following table describe the attributes associated to the previous tags to give some information about these elements.
 |Attribute|Description|Tag|Possible Values
@@ -49,4 +49,4 @@ The following table describe the attributes associated to the previous tags to g
 |aref|Identifies an <actor> element. It is used to reference an actor that is already defined in the model|depender><dependee>||
 |iref|Identifies a <ielement> element. It is used to reference an intentional element that is already defined in the model|<ielement><depender><dependee>||
 
-Detailed information about the iStarML can be found in the [iStarML website](http://www.upc.edu/gessi/istar/tools/istarml/)
+Detailed information about the iStarML can be found in the [iStarML website](http://www.upc.edu/gessi/istar/tools/istarml/).
