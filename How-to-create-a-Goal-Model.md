@@ -8,8 +8,8 @@ Secondly, the **Strategic Rationale (SR) diagram** represents the internal actor
 Detailed information about the language can be found in:
 * Yu, E.:*Modeling strategic relationships for process reengineering*. Ph.D. dissertation, Univ. Toronto, 1995.
 * Yu, E.: *Social Modeling for Requirements Engineering*. Cambridge, Mass.: The MIT Press, 2011. Cooperative Information Systems Series.
-* [i* Quick Guide](http://istar.rwth-aachen.de/tiki-index.php?page=iStarQuickGuide) provided by the i* Wiki
-* [i* Guide](http://istar.rwth-aachen.de/tiki-index.php?page=i%2A+Guide) provided by the i* Wiki
+* <a href="http://istar.rwth-aachen.de/tiki-index.php?page=iStarQuickGuide" target="_blank">i* Quick Guide</a> provided by the i* Wiki
+* <a href="http://istar.rwth-aachen.de/tiki-index.php?page=i%2A+Guide" target="_blank"> i* Guide </a> provided by the i* Wiki
 
 #i* Metamodel
 This metamodel is based in the seminal Yu’s definition [Ph.D dissertation 1995] although the different types of contributions proposed in its wiki evolution have been incorporated into the definition since they provide more expressive power to the models with several types of positive and negative contributions and also the ability to decompose softgoals using And and Or.
@@ -50,4 +50,4 @@ The following table describe the attributes associated to the previous tags to g
 |aref|Identifies an \<actor\> element. It is used to reference an actor that is already defined in the model|\<depender\>\<dependee\>||
 |iref|Identifies a \<ielement\> element. It is used to reference an intentional elementthat is already defined in the model|\<ielement\>\<depender\>\<dependee\>||
 
-Detailed information about the iStarML can be found in the [iStarML website](http://www.upc.edu/gessi/istar/tools/istarml/).
+Detailed information about the iStarML can be found in the <a href="http://www.upc.edu/gessi/istar/tools/istarml/" target="_blank">iStarML website</a>.
