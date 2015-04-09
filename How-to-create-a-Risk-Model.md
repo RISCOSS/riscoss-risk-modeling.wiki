@@ -46,8 +46,8 @@ RiskML models are stored into xml files. The DTD of the RikML xml files is repor
 ```xml
 <!ELEMENT riscoss (model+)>
 <!ELEMENT diagram (entities, relationships)>
-<!ELEMENT entities ((indicator | situation | event | goal)*)>
-<!ELEMENT relationships ((indicate | expose | protect | increase | reduce | impact)*)>
+<!ELEMENT entities ((indicator|situation|event|goal)*)>
+<!ELEMENT relationships ((indicate|expose|protect|increase|reduce|impact)*)>
 <!ATTLIST indicate target IDREF #REQUIRED>
 <!ATTLIST indicate source IDREF #REQUIRED>
 <!ATTLIST indicate weight CDATA #IMPLIED>
@@ -88,7 +88,7 @@ RiskML models are stored into xml files. The DTD of the RikML xml files is repor
 <!ATTLIST event id ID #REQUIRED>
 <!ATTLIST event label CDATA "">
 <!ATTLIST event output CDATA "true">
-<|ATTLIST property name (input | label | question | datatype | output | min | max)>
+<|ATTLIST property name (input|label|question|datatype|output|min|max)>
 <|ATTLIST property value #REQUIRED>
 ```
 File riskml-schema.txt in risk-models folder contains the XML schema for the RiskML language. 
