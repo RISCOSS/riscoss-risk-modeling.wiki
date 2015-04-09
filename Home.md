@@ -7,4 +7,5 @@ RISCOSS approach to the problem of risk management in OSS is based on a three-la
 In Layer I we deal with data collected from OSS communities, projects and experts that determines the risk drivers resulting from raw data collected over time and aggregated over specific time windows. Layer II it is defined the set of indicators of possible risks and models that allow linking these risks to the possible objectives of the adopting organization. The indicators are variables extracted via the analysis of the data coming from Layer I. **Risk Models** allow the representation of the possible causes of risks, the risk indicators, and of their connection to the possible risk events for the adopter organization (Layers I and II). Moreover, the risk model also allows representing the impact that the possible risk events have on the strategic and business goals of the organization as presented in Layer III. The strategic and business goals are represented in the **Goal Models**.
 
 #Tutorials/Guides for modellers
- 
+
+[How to create a Risk Model](How to create a Risk Model)
