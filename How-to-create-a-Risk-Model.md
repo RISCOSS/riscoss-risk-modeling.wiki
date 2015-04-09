@@ -14,27 +14,27 @@ The RiskML meta-model defines the modelling primitives of risk and the interplay
 ##RiskML Primitives
 |Construct | Definition |
 |----------|------------|
+|Event|An event is the occurrence, at a given place and time, of a change in circumstances for the concept of risk event in requirements engineering).|
 |Indicator|An indicator is representation of one (raw value) or more (composite value) measures of some entity|
 |Situation|A situation is a partial state-of-affairs where some facts are true, others false, and some neither true nor false|
-|Event|An event is the occurrence, at a given place and time, of a change in circumstances for the concept of risk event in requirements engineering).|
 
 |Attribute|Definition|
 |---------|----------|
-|Satisfaction|A situation is satisfied if there is evidence that the state of affairs it describes holds|
-|Likelihood|An event is likely if it’s occurrence is possible|
+|Exposure|Probability and Criticality values are relevant to the extent that they tell us understand which **events **are potentially dangerous, that is, are risky. We call this Riskiness value|
+|Likelihood|An **event **is likely if it’s occurrence is possible|
+|Satisfaction|A **situation **is satisfied if there is evidence that the state of affairs it describes holds|
+|Satisfiability|A **goal **is satisfiable if there is some evidence that it may be fulfilled in the future; if there is evidence that something may prevent the goal’s fulfilment, the goal is said to be threatened|
 |Significance|An event is significant if its occurrence is perceived as negative with respect to some goals or assets|
-|Exposure|Probability and Criticality values are relevant to the extent that they tell us under- stand which events are potentially dangerous, that is, are risky. We call this Riskiness value|
-|Satisfiability|A goal is satisfiable if there is some evidence that it may be fulfilled in the future; if there is evidence that something may prevent the goal’s fulfilment, the goal is said to be threatened|
-|Relationship|Definition|
-|---------|----------|
-|Expose|An Expose relation indicates that the occurrence of the relation’s source(s) may cause the occurrence of the relation’s target|
-|Protect|A Protect relation indicates that the occurrence of the relation’s source(s) may pre- vent the occurrence of the relation’s target|
-|Expose|An Increase relation indicates that the occurrence of the relation’s source(s) causes the occurrence of the relation’s target to be perceived as critical|
-|Reduce|A Reduce relation indicates that the occurrence of the relation’s source(s) causes the occurrence of the relation’s target to be perceived as not significant.|
-|||
-|||
-|||
-|||
-|||
+
+|Relationship|Definition|Constraint|
+|------------|----------|----------|
+|Expose|An Expose relation indicates that the occurrence of the relation’s source(s) may cause the occurrence of the relation’s target|From a situation to an event. If the situation is satisfied, then the event is possible. From an event to an event. If the source event is possible, then the target event is possible|
+|Protect|A Protect relation indicates that the occurrence of the relation’s source(s) may pre- vent the occurrence of the relation’s target|A Protect relation indicates that the occurrence of the relation’s source(s) may pre- vent the occurrence of the relation’s target|
+|Impact|An Impact relation indicates that if the relation’s sources are critical, their occurrence causes a negative impact on the relation’s target|From an event to a Goal|
+|Indicate|An Indicate relation indicates to what extent the value of a source Indicator makes the target Situation satisfied|From an Indicator to a Situation, through a transformation function (1)|
+|Increase|An Increase relation indicates that the occurrence of the relation’s source(s) causes the occurrence of the relation’s target to be perceived as critical|From a situation to an event. If the situation is satisfied, then the event is dangerous|
+|Reduce|A Reduce relation indicates that the occurrence of the relation’s source(s) causes the occurrence of the relation’s target to be perceived as not significant|From a situation to an event. If the situation is satisfied, then the event is inoffensive|
+
+(1)**Transformation Functions**. An indicator depends on the underlying measure(s) through e certain function. A transformation function maps absolute numbers of measures onto indicator intervals [0..1]. Function can be of different nature. Pure mathematical functions, such as 1-(1/(x+1)), depend only on the measurement; more sophisticated functions depend on other statistical parameters, such as the standard deviation of the measures. Transformation function can be customized using embedded JavaScript code. The precise transformation function is embedded into the mode files, and is called by the risk analysis engine when a risk analysis is executed on that model.
 
 #Risk Model persistency
