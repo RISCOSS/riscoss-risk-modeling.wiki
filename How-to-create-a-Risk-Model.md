@@ -91,4 +91,4 @@ RiskML models are stored into xml files. The DTD of the RikML xml files is repor
 <|ATTLIST property name (input|label|question|datatype|output|min|max)>
 <|ATTLIST property value #REQUIRED>
 ```
-File riskml-schema.txt in risk-models folder contains the XML schema for the RiskML language. 
+File riskml-schema.txt in **docs folder** contains the XML schema for the RiskML language. 
