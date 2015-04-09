@@ -9,5 +9,5 @@ Detailed information about the language can be found in:
 * Yu, E.:*Modeling strategic relationships for process reengineering*. Ph.D. dissertation, Univ. Toronto, 1995.
 * Yu, E.: *Social Modeling for Requirements Engineering*. Cambridge, Mass.: The MIT Press, 2011. Cooperative Information Systems Series.
 * i* Wiki: 
-** [i* Quick Guide](http://istar.rwth-aachen.de/tiki-index.php?page=iStarQuickGuide)
-** [i* Guide](http://istar.rwth-aachen.de/tiki-index.php?page=i%2A+Guide)
+* [i* Quick Guide](http://istar.rwth-aachen.de/tiki-index.php?page=iStarQuickGuide)
+* [i* Guide](http://istar.rwth-aachen.de/tiki-index.php?page=i%2A+Guide)
