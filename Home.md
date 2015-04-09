@@ -1,6 +1,6 @@
 # Welcome to the RISCOSS Risk Modeling repository
 
-Our general approach to the problem of risk management in OSS is based on a three-layered strategy. The layers cover the gathering of data from OSS communities, OSS projects and experts (Layer I), a population of risk indicators variables (Layer II) that can be then analysed in order to establish a top layer presenting the impact of risks on business goals (Layer III). 
+RISCOSS approach to the problem of risk management in OSS is based on a three-layered strategy. The layers cover the gathering of data from OSS communities, OSS projects and experts (Layer I), a population of risk indicators variables (Layer II) that can be then analysed in order to establish a top layer presenting the impact of risks on business goals (Layer III). 
 
 ![](https://github.com/RISCOSS/riscoss-risk-modeling/wiki/images/RISCOSSmodels.png)
 
