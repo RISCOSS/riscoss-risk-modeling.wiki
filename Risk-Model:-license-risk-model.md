@@ -1,2 +1,0 @@
-This risk model corresponds to the file **license-risk-model.xml** in the risk-model folder.
-![license-risk-model.xml](https://github.com/RISCOSS/riscoss-risk-modeling/wiki/images/license-risk-model.png)
