@@ -1,11 +1,7 @@
 # Welcome to the RISCOSS Risk Modeling repository
 
-The [RISCOSS project] (http://www.riscoss.eu) will offer novel risk identification, management and mitigation tools and methods for community-based and industry-supported OSS development. 
+Our general approach to the problem of risk management in OSS is based on a three-layered strategy. The layers cover the gathering of data from OSS communities, OSS projects and experts (Layer I), a population of risk indicators variables (Layer II) that can be then analysed in order to establish a top layer presenting the impact of risks on business goals (Layer III). 
 
-RISCOSS will deliver a decision-making management platform integrated in a business-oriented decision-making framework, which together support placing technical OSS adoption decisions into organizational, business strategy and broader OSS community context.
+![](images/RISCOSSmodels.png)
 
-This repository cointains the models that can be used in the RISCOSS platform (configuring the risk configurations) in order to get the risk analysis (running risk sessions) associated to an entity.
-
-In the RISCOSS platform we have 2 kinds of models (risk and goal models), these models are needed to describe the assessed risks and the impacted goals for a concrete entity. In order to perform the risk analysis for an specific entity, the risk models can use some data gathered by the data collectors configured for this entity.
-
-Please see https://github.com/RISCOSS/riscoss-data-collector repository for detailed information about the data collectors.
+In Layer I we deal with data collected from OSS communities, projects and experts that determines the risk drivers resulting from raw data collected over time and aggregated over specific time windows. Layer II it is defined the set of indicators of possible risks and models that allow linking these risks to the possible objectives of the adopting organization. The indicators are variables extracted via the analysis of the data coming from Layer I. **Risk Models** allow the representation of the possible causes of risks, the risk indicators, and of their connection to the possible risk events for the adopter organization (Layers I and II). Moreover, the risk model also allows representing the impact that the possible risk events have on the strategic and business goals of the organization as presented in Layer III. The strategic and business goals are represented in the **Goal Models**.
