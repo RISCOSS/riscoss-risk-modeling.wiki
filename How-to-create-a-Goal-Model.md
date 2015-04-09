@@ -38,6 +38,7 @@ The following table describes the tags used by iStarML to represent the differen
 |\<dependee\>|Contains the information regarding the dependee in a dependency. It must be inside a \<dependency\> element|
 
 The following table describe the attributes associated to the previous tags to give some information about these elements.
+
 |Attribute|Description|Tag|Possible Values
 |---------|-----------|---|---------------|
 |id|Identifies the model element|All||	
