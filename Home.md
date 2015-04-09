@@ -10,3 +10,5 @@ In Layer I we deal with data collected from OSS communities, projects and expert
 
 [How to create a Risk Model](How to create a Risk Model)
 [How to create a Goal Model](How to create a Goal Model)
+
+[How to create a Goal Model](How to create a Goal Model)
