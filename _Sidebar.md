@@ -5,4 +5,4 @@
 * [How to create a Goal Model](How to create a Goal Model)
 
 **Risk Models**
-* [Risk Model: license-risk-model.xml](license-risk-model)
+* [license-risk-model.xml](license-risk-model)
