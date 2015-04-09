@@ -1,6 +1,4 @@
 [RISCOSS Models](Home)
-###Repository
-[RISCOSS/riscoss-risk-modeling](https://github.com/RISCOSS/riscoss-risk-modeling)
 
 ###Tutorials/Guides
 [How to create a Risk Model](How to create a Risk Model)
