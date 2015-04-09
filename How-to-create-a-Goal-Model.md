@@ -42,12 +42,12 @@ The following table describe the attributes associated to the previous tags to g
 |Attribute|Description|Tag|Possible Values
 |---------|-----------|---|---------------|
 |id|Identifies the model element|All||	
-|name|Gives a name for the element|<diagram><actor><ielement>||
-|type|Gives information regarding the element type|<actor>|agent, role, position|
-|||<actorLink>|is_part_of, is_a, covers, occupies|
-|||<ielement>|goal, softgoal, task, resource|
-|||<ielementLink>|means-end, decomposition, contribution
-|aref|Identifies an <actor> element. It is used to reference an actor that is already defined in the model|depender><dependee>||
-|iref|Identifies a <ielement> element. It is used to reference an intentional element that is already defined in the model|<ielement><depender><dependee>||
+|name|Gives a name for the element|\<diagram\>\<actor\>\<ielement\>||
+|type|Gives information regarding the element type|\<actor\>|agent, role, position|
+|||\<actorLink\>|is_part_of, is_a, covers, occupies|
+|||\<ielement\>|goal, softgoal, task, resource|
+|||\<ielementLink\>|means-end, decomposition, contribution
+|aref|Identifies an \<actor\> element. It is used to reference an actor that is already defined in the model|\<depender\>\<dependee\>||
+|iref|Identifies a \<ielement\> element. It is used to reference an intentional elementthat is already defined in the model|\<ielement\>\<depender\>\<dependee\>||
 
 Detailed information about the iStarML can be found in the [iStarML website](http://www.upc.edu/gessi/istar/tools/istarml/).
