@@ -19,3 +19,6 @@ This metamodel is based in the seminal Yu’s definition [Ph.D dissertation 1995
 * Other classes appear for modeling support (e.g., DependableNode).
 
 ![](https://github.com/RISCOSS/riscoss-risk-modeling/wiki/images/iStarMetamodel.png)
+
+#i* Persistency
+
