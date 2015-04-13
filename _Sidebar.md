@@ -9,5 +9,5 @@
 * [license-risk-model.xml](license-risk-model)
 
 **Goal Models**
-* [oss acquisition.istarml](https://github.com/RISCOSS/riscoss-risk-modeling/blob/master/goal-models/acquisition_v2.0.png)
+* [oss acquisition.istarml](OSS Acquisition model)
 
