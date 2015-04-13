@@ -1,4 +1,4 @@
-This goal model corresponds to the file oss acquisition_v2.0.istarml in the goal-model folder. 
+This goal model corresponds to the file oss **acquisition_v2.0.istarml** in the goal-model folder. 
 
 The model for the OSS acquisition adoption strategy shows how the adopter organization only obtains the component from the OSS community and does not give back any return to the community. Therefore, it can be observed from the model that only outgoing dependencies stem from the adopter organization actor. 
 
