@@ -1,0 +1,1 @@
+This goal model corresponds to the file oss acquisition_v2.0.istarml in the goal-model folder. 
