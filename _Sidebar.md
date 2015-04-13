@@ -8,6 +8,6 @@
 **Risk Models**
 * [license-risk-model.xml](license-risk-model)
 
-** Goal Models**
+**Goal Models**
 * [oss acquisition.istarml](oss acquisition model)
 
