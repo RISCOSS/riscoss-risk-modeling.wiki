@@ -26,4 +26,5 @@ If you need to include some images in the wiki pages, we need to store them in t
 This repository contains a folder named "images", where you can add the images you need. 
 
 For using these images in the Wiki pages, you need to use a sentence like:
+
 `![](https://github.com/RISCOSS/riscoss-risk-modeling/wiki/images/RISCOSSmodels.png)`
