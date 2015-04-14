@@ -12,6 +12,6 @@ In Layer I we deal with data collected from OSS communities, projects and expert
 [How to create a Goal Model](How to create a Goal Model)
 
 # Goal Models
-[oss acquisition.istarml](OSS Acquisition model)
+[oss acquisition.istarml](OSS Acquisition model)<br>
 [oss integration.istarml](OSS Integration model)
 
