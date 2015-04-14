@@ -23,7 +23,7 @@ If you need to include some images in the wiki pages, we need to store them in t
 
 ` git clone git@github.com:riscoss/riscoss-risk-modeling.wiki.git`
 
-This repository contains a folder named "images", where you can add the images you need. 
+This repository contains a folder named `images`, where you can add the images you need. 
 
 For using these images in the Wiki pages, you need to use a sentence like:
 
