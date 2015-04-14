@@ -7,4 +7,5 @@
 
 **Goal Models**
 * [oss acquisition.istarml](OSS Acquisition model)
+* [oss integration.istarml](OSS Integration model)
 
