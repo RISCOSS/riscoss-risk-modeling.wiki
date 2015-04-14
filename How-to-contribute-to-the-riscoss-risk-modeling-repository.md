@@ -13,3 +13,16 @@ _Option 2:_
 ## Repository Structure
 * **risk-models folder** contains the files corresponding to the Risk Models (using RiskML modelling language)
 * **goal-models folder** contains the files corresponding to the Goal Models (using i* modelling language)
+
+## Documenting
+For the documentation, we use the Wiki provided by github for this respository. You can:
+- Add some pages
+- Add some direct links in the sidebar locate at the right
+
+If you need to include some images in the wiki pages, we need to store them in the folder "images" for this wiki. For clonning the wiki repository, you can execute:
+` git clone git@github.com:riscoss/riscoss-risk-modeling.wiki.git`
+
+This repository contains a folder named "images", where you can add the images you need. 
+
+For using these images in the Wiki pages, you need to use a sentence lik:
+'![](https://github.com/RISCOSS/riscoss-risk-modeling/wiki/images/RISCOSSmodels.png)'
