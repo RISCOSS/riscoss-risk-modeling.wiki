@@ -1,8 +1,8 @@
-This goal model corresponds to the file oss **integration_v2.0.istarml** in the **goal-model folder**. 
+This goal model corresponds to the file oss **integration_v2.1.istarml** in the **goal-model folder**. 
 
 The OSS integration adoption strategy requires sharing and co-creation of OSS between the adopter and the OSS community (see Figure 3). This collaboration means a give and take to the benefit of all involved parties. For instance, the adopter might use existing OSS components that have been developed by the community, and pay back in terms of bug reports, patches, etc.
 
-![/RISCOSS/riscoss-risk-modeling/goal-models/integration_v2.0.png](https://github.com/RISCOSS/riscoss-risk-modeling/blob/master/goal-models/integration_v2.0.png)
+![/RISCOSS/riscoss-risk-modeling/goal-models/integration_v2.0.png](https://github.com/RISCOSS/riscoss-risk-modeling/blob/master/goal-models/integration_v2.1.png)
 
 In this case, the adopter organization wants to benefit from co-creation (softgoal _Benefit from co-creation taken_); it is interested on being involved in the OSS community (softgoal _OSS involvement_) and on influencing it (softgoal _OSS evolution influenced_).
 
