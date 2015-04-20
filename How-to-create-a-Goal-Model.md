@@ -49,7 +49,7 @@ The following table describe the attributes associated to the previous tags to g
 |||\<ielementLink\>|means-end, decomposition, contribution
 |aref|Identifies an \<actor\> element. It is used to reference an actor that is already defined in the model|\<depender\>\<dependee\>||
 |iref|Identifies a \<ielement\> element. It is used to reference an intentional elementthat is already defined in the model|\<ielement\>\<depender\>\<dependee\>||
-|output_(1)_|specifies that this element should be shown in the RISCOSS risk analysis session results|All| true|
+|output _(1)_|specifies that this element should be shown in the RISCOSS risk analysis session results|All| true|
 
 _(1)_ attribute not defined in the iStarML specifiction, RISCOSS specific attribute 
 
