@@ -9,7 +9,7 @@ The RISCOSS risk modelling language contains the main concepts of **Indicator**,
 ##RiskML Metamodel
 The RiskML meta-model defines the modelling primitives of risk and the interplay between risk, goals and the ecosystem. Situations and events are the core of the meta-model. The evidence to be in a certain situation can be quantified (especially in an OSS context) by means of indicators, which were empirically evaluated or approved by experts and base on measurements of available data. Situations represent the causes for risks to appear, while events represent the manifestation of a risk. Expose, increase, protect and reduce relations from situations (and events) to events quantify the likelihood for an event to occur and the significance of its consequences. Events impact the satisfaction of goals that actors desire to be achieved. This impact may be propagated to other goals, e.g. through i* contribution and decomposition relationships (see How to create a Goal Model). 
 
-![](https://github.com/RISCOSS/riscoss-risk-modeling/wiki/images/RiskMLmetamodel.png)
+[[images/RiskMLmetamodel.png]]
 
 ##RiskML Primitives
 |Construct | Definition |
