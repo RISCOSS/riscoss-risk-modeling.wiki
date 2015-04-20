@@ -3,7 +3,7 @@ Goal models are represented using the modelling language i*, that allows represe
 The i* language is composed basically of a set of graphic constructs which can be used in two diagrams. Firstly, the **Strategic Dependency (SD) diagram**, which allows the representation of organizational **Actors**, specialized on **Roles**, **Positions **and **Agents**. Actors can be related by **is-a**, **is-part-of**, **covers**, **instance-of**, **plays** and **occupies** relationships. Actors can also have social **dependencies**. A Dependency is a relationship between two actors, one of them, named **Depender**, who depends for the accomplishment of some internal intention from a second actor, named **Dependee**. The dependency is characterized by an intentional element (**Dependum**) which represents the dependency’s element. The primary intentional elements are: **Resource**, **Task**, **Goal** and **Softgoal**. A softgoal represents a goal that can be partially satisfied, or a goal that requires additional agreement about how it is satisfied. Softgoals are usually used for representing non-functional requirements and quality concerns.
 Secondly, the **Strategic Rationale (SR) diagram** represents the internal actors’ rationale. The separation between the external and internal actor’s worlds is represented by the actor’s boundary. Inside this boundary the rationality of each actor is represented using the same types of intentional elements described above. Additionally these intentional elements can be interrelated by using relationships such as **Means-end** (e.g., a task can be a mean to achieve a goal), **Contributions** (e.g., some resource could contribute to reach a quality concern or softgoal) and **Decompositions** (e.g., a task can be divided into subtasks).
 
-![](https://github.com/RISCOSS/riscoss-risk-modeling/wiki/images/iStarExample.png)
+[[images/iStarExample.png]]
 
 Detailed information about the language can be found in:
 * Yu, E.:*Modeling strategic relationships for process reengineering*. Ph.D. dissertation, Univ. Toronto, 1995.
@@ -18,7 +18,7 @@ This metamodel is based in the seminal Yu’s definition [Ph.D dissertation 1995
 *  **Dependencies**. In our work, we just need dependencies among pairs of elements, either actors or intentional elements inside actors’ boundaries. Dependums may be of the same types than intentional elements.
 * Other classes appear for modeling support (e.g., DependableNode).
 
-![](https://github.com/RISCOSS/riscoss-risk-modeling/wiki/images/iStarMetamodel.png)
+[[images/iStarMetamodel.png]]
 
 #i* Persistency
 i* models are stored using the XML format named iStarML, the i* mark-up language. This formatting language allows saving models textually, using XML specific tags and attributes to describe the different element in the model. Although the primary focus of iStarML is model interchange, i.e. the provision of an interoperability standard, in the current state of the platform it is also used for implementing model persistence.
