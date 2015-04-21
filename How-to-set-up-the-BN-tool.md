@@ -23,7 +23,7 @@ Identify relevant data repositories (e.g. _bugs and release information from [ht
 
 # Define risk model structure
 The structure is based on the 3-layer approach (see [[Home]])
-[[images/BN/BNToolSetup_steps.jpg]]
+[[images/BN/BN.png]]
 
 ## Risk Drivers Distribution Groups (Layer 1)
 The distribution levels of each data element or SNA metrics (e.g. ‘_Commit Frequency_’ or ‘_Licenses and IP_’)
