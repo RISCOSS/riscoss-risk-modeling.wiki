@@ -9,7 +9,8 @@ In Layer I we deal with data collected from OSS communities, projects and expert
 #Tutorials/Guides for modellers
 [How to contribute to the riscoss risk modeling repository](How to contribute to the riscoss risk modeling repository)<br><br>
 [How to create a Risk Model](How to create a Risk Model)<br>
-[How to create a Goal Model](How to create a Goal Model)
+[How to create a Goal Model](How to create a Goal Model)<br>
+[How to set up the BN tool](How to set up the BN tool)
 
 # Goal Models
 [oss acquisition.istarml](OSS Acquisition model)<br>
