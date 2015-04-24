@@ -7,6 +7,6 @@
 [How to set up the BN tool](How to set up the BN tool)<br>
 
 ###Goal Models
-[oss acquisition.istarml](OSS Acquisition model)
-[oss integration.istarml](OSS Integration model)
+[oss acquisition.istarml](OSS Acquisition model)<br>
+[oss integration.istarml](OSS Integration model)<br>
 
