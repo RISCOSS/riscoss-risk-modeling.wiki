@@ -11,5 +11,6 @@
 [oss integration.istarml](OSS Integration model)<br>
 
 ###Others
-[RISCOSS](https://github.com/RISCOSS/riscoss-corporate/wiki)<br>
+[RISCOSS Corporate](https://github.com/RISCOSS/riscoss-corporate/wiki)<br>
+[RISCOSS GithubAnalizer](https://github.com/RISCOSS/riscoss-githubanalyzer/wiki)<br>
 [Risk Data Colletors](https://github.com/RISCOSS/riscoss-data-collector/wiki)<br>
