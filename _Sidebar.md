@@ -6,9 +6,9 @@
 [How to create a Goal Model](How to create a Goal Model)<br>
 [How to set up the BN tool](How to set up the BN tool)<br>
 
-###Goal Models
-[oss acquisition.istarml](OSS Acquisition model)<br>
-[oss integration.istarml](OSS Integration model)<br>
+### Models
+[Goal Models](Goal Models)<br>
+[Risk Models](Risk Models)<br>
 
 ###Others
 [RISCOSS Corporate](https://github.com/RISCOSS/riscoss-corporate/wiki)<br>
