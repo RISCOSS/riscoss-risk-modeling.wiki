@@ -1,8 +1,8 @@
 #Licensing Models
-* generic_license_risks.xml
-* licence_ow2.xml
-* detailed license risk: 3 files containing the risk models for a 2-layered structure: project (project-risk.xml and declining_risk.xml) containing OSS Componenents (indicators.xml)
-* detailed license (BN): 3 files containing a Bayesian Network trained for analysing license risk for OSS components (licenseRisk.xdsl, ComponentLicense.xdsl and CompoenetLicenseStatic.xdsl)
+* **generic_license_risks.xml**
+* **licence_ow2.xml**
+* **detailed license risk**: 3 files containing the risk models for a 2-layered structure: project (project-risk.xml and declining_risk.xml) containing OSS Componenents (indicators.xml)
+* **detailed license** (BN): 3 files containing a Bayesian Network trained for analysing license risk for OSS components (licenseRisk.xdsl, ComponentLicense.xdsl and CompoenetLicenseStatic.xdsl)
 
 #Maintenance Models
 ##Activiness Modes
