@@ -5,7 +5,7 @@
 * **detailed license** (BN): 3 files containing a Bayesian Network trained for analysing license risk for OSS components (licenseRisk.xdsl, ComponentLicense.xdsl and CompoenetLicenseStatic.xdsl)
 
 #Maintenance Models
-##Activiness Modes
+##Activeness Modes
 * **activiness_ow2.xml**
 * **github_activiness_risk.xml**
 * **Moodbile Project** (BN): 3 files containing a Bayesian Network trained for anlyasing risks for Moodbile project (Activiness.xdsl, Risk.xdsl and Timeliness.xdsl)
