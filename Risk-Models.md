@@ -19,5 +19,5 @@
 * **github_project_risks.xml**
 
 #Security Models
-* security-model.xml
-* security-model-project.xml
+* **security-model.xml**
+* **security-model-project.xml**
