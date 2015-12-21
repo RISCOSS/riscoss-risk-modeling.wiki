@@ -12,7 +12,8 @@ In Layer I we deal with data collected from OSS communities, projects and expert
 * [How to create a Goal Model](How to create a Goal Model)<br>
 * [How to set up the BN tool](How to set up the BN tool)
 
-# Goal Models
-* [oss acquisition.istarml](OSS Acquisition model)<br>
-* [oss integration.istarml](OSS Integration model)
+### Models
+* [Goal Models](Goal Models)<br>
+* [Risk Models](Risk Models)<br>
+
 
