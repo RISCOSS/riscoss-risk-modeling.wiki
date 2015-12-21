@@ -2,7 +2,7 @@
 * [**OSS Acquisition Model**](OSS Acquisition Model): Using an existent OSS component without involvement in the OSS Community arround it.
 * [**OSS Integration Model**](OSS Integration model): Using an existing OSS component with involvement in the OSS Community arround it. Being interested in co-creation.
 * **OSS Takeover Model**: Using an existen OSS component with the role of leading the OSS Community arround it. 
-* ** OSS Fork Model**: Creating a new OSS project, forking an existing one without taking the role of leading the new community.
+* **OSS Fork Model**: Creating a new OSS project, forking an existing one without taking the role of leading the new community.
 * **OSS Initiative Model**: Creating a new OSS project, taking the role of leading the new community arround it.
 * **OSS Release Model**: Creating a new OSS project without creating a new OSS community arround it.
 
