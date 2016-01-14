@@ -2,7 +2,7 @@ The models will be placed in the corresponding folder depending on the model kin
 * file containing the textual representaion of the model. Using iStarML, the i* mark-up language (the extension **must be istarml**) for goal models and RiskML for risk models. _[Mandatory]_
 * file containing the graphical representatation of the model. _[Optional]_
 * the source file (when a tool is used). _[Optional]_ 
-* a brief description about how to used and the content in the readme.md file
+* a brief description about how to used and the content in the README.md file _[Desirable]_
 
 ## Repository Structure
 * **risk-models folder** contains the files corresponding to the Risk Models (using RiskML modelling language)
