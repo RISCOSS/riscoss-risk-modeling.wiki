@@ -2,7 +2,7 @@ This goal model corresponds to the file oss **acquisition_v2.1.istarml** in the 
 
 The model for the OSS acquisition adoption strategy shows how the adopter organization only obtains the component from the OSS community and does not give back any return to the community. Therefore, it can be observed from the model that only outgoing dependencies stem from the adopter organization actor. 
 
-![/RISCOSS/riscoss-risk-modeling/goal-models/acquisition_v2.0.png](https://github.com/RISCOSS/riscoss-risk-modeling/blob/master/goal-models/acquisition_v2.1.png)
+![/RISCOSS/riscoss-risk-modeling/goal-models/acquisition_v2.0.png](https://github.com/RISCOSS/riscoss-risk-modeling/blob/master/goal-models/acquisition.png)
 
 The adopter is interested on using an existing OSS component (as represented by the goal _Take benefit from OSS community_) but it is not necessarily interested on the successive releases of the adopted OSS component produced by the community for the maintenance of its product (goal _Do not care OSS evolution for maintenance_). For this purpose it does not need to be involved in the OSS community that produces that OSS component (softgoal _OSS involvement minimised_).  
 
